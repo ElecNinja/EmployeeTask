@@ -28,7 +28,7 @@ namespace EmployeeManagementAPI.Controllers
             }
         }
 
-        // GET: api/Employees/5
+        // GET: api/Employees/id
         [HttpGet]
         public IHttpActionResult Get(int id)
         {
@@ -72,7 +72,7 @@ namespace EmployeeManagementAPI.Controllers
             }
         }
 
-        // PUT: api/Employees/5
+        // PUT: api/Employees/id
         [HttpPut]
         public IHttpActionResult Put(int id, [FromBody] Employee employee)
         {
@@ -94,7 +94,7 @@ namespace EmployeeManagementAPI.Controllers
             }
         }
 
-        // DELETE: api/Employees/5
+        // DELETE: api/Employees/id
         [HttpDelete]
         public IHttpActionResult Delete(int id)
         {
