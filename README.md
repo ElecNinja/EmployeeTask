@@ -4,7 +4,7 @@ A simple CRUD API built using C#, ASP.NET Web API and ADO.NET
 
 The project allows users to manage employee records stored in a SQL Server database
 
-## I used
+## Tech
 - C#
 - ASP.NET Web API (.NET 4.8)
 - Microsoft SQL Server
